@@ -4,7 +4,7 @@ site_url: https://adityasasidhar.github.io/doctopus/
 repo_name: adityasasidhar/doctopus
 repo_url: https://github.com/adityasasidhar/doctopus
 edit_uri: edit/main/docs/
-copyright: Copyright &copy; 2026 Aditya Sasidhar · MIT License
+copyright: Copyright &copy; 2026 <a href="https://adityasasidhar.github.io/">Aditya Sasidhar</a> · MIT License
 
 # Internal design specs and plans live next to the site sources but are not published.
 exclude_docs: |
